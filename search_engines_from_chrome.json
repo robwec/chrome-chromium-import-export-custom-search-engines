@@ -1,0 +1,27 @@
+[
+    {
+        "keyword": "du",
+        "name": "DuckDuckGo",
+        "url": "https://duckduckgo.com/?q={searchTerms}"
+    },
+    {
+        "keyword": "dui",
+        "name": "duckduckgo images",
+        "url": "https://duckduckgo.com/?q={searchTerms}&iax=images&ia=images"
+    },
+    {
+        "keyword": "goog",
+        "name": "google.com",
+        "url": "https://www.google.com/search?q={searchTerms}&udm=14"
+    },
+    {
+        "keyword": "qw",
+        "name": "qwant",
+        "url": "https://www.qwant.com/?q={searchTerms}"
+    },
+    {
+        "keyword": "bing",
+        "name": "bing.com",
+        "url": "https://www.bing.com/search?q={searchTerms}"
+    }
+]
